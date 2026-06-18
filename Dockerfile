@@ -4,8 +4,11 @@ FROM jenkins/jenkins:lts
 USER root
 
 # команда, которая устанавливает git, python, pip
-RUN apt-get update && apt-get intsall -y git python3 python3-pip
-
+RUN apt-get update && \
+    apt-get install -y \
+    git \
+    python3 \
+    python3-pip
 
 USER jenkins
 
